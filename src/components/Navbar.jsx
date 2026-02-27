@@ -29,9 +29,9 @@ export default function Navbar() {
                 </Link>
 
                 <ul className={`navbar-links ${mobileOpen ? 'open' : ''}`}>
-                    <button className="mobile-close-btn" onClick={() => setMobileOpen(false)}>
+                    {/* <button className="mobile-close-btn" onClick={() => setMobileOpen(false)}>
                         <HiX />
-                    </button>
+                    </button> */}
                     {navLinks.map((link) => (
                         <li key={link.to}>
                             <Link
